@@ -1,6 +1,6 @@
 <div align="center">
 
-# What's good, Big Dawg? I'm Esatovin Victoria👋
+# Sup? Esatovin Victoria here👋
 
 ### Informatics Engineering Student | Web Developer | Machine Learning Enthusiast | Back-end Enthusiasts 
 
